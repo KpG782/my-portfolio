@@ -1,0 +1,91 @@
+---
+// Network Infrastructure Section - Linux Terminal Style
+---
+
+<section id="network" class="py-12 sm:py-16 bg-gradient-to-br from-gray-50 via-gray-100 to-gray-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 font-mono">
+	<div class="container mx-auto px-4 sm:px-6 max-w-6xl">
+		<!-- Terminal Header -->
+		<div class="mb-6 sm:mb-8 text-center text-xs sm:text-sm">
+			<span class="text-green-500 dark:text-green-400">jessan@portfolio</span>
+			<span class="text-gray-500 dark:text-gray-400">:</span>
+			<span class="text-blue-400 dark:text-blue-300">~</span>
+			<span class="text-gray-500 dark:text-gray-400">$</span>
+			<span class="text-gray-300 dark:text-gray-400 ml-2">cat network_infrastructure.md</span>
+		</div>
+
+		<div class="text-yellow-400 dark:text-yellow-300 text-xs sm:text-sm mb-3 sm:mb-4 text-center">## NETWORK_INFRASTRUCTURE</div>
+		<p class="text-center text-gray-600 dark:text-gray-400 mb-8 sm:mb-12 text-xs sm:text-sm px-4">
+			<span class="text-cyan-400 dark:text-cyan-300"># Description:</span> Designing and implementing secure network topologies
+		</p>
+
+		<div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 items-center">
+			<!-- Network Diagram -->
+			<div class="relative group">
+				<div class="bg-gray-800 dark:bg-gray-900 rounded-lg border-2 border-gray-700 dark:border-gray-600 overflow-hidden shadow-xl group-hover:border-green-500 dark:group-hover:border-green-400 transition">
+					<div class="bg-gray-700 dark:bg-gray-800 px-4 py-2 border-b border-gray-600 dark:border-gray-700 flex items-center gap-2">
+						<div class="flex gap-1.5">
+							<div class="w-3 h-3 rounded-full bg-red-500"></div>
+							<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+							<div class="w-3 h-3 rounded-full bg-green-500"></div>
+						</div>
+						<span class="text-gray-300 dark:text-gray-400 text-sm ml-2">network-diagram.jpg</span>
+					</div>
+					<img 
+						src="/network-diagram.jpg" 
+						alt="Network Infrastructure Diagram"
+						class="w-full h-auto"
+					/>
+				</div>
+			</div>
+
+			<!-- Details & Download -->
+			<div class="space-y-6">
+				<!-- Terminal Window for Achievements -->
+				<div class="bg-gray-800 dark:bg-gray-900 rounded-lg border border-gray-700 dark:border-gray-600 overflow-hidden shadow-xl">
+					<div class="bg-gray-700 dark:bg-gray-800 px-4 py-2 border-b border-gray-600 dark:border-gray-700 flex items-center gap-2">
+						<div class="flex gap-1.5">
+							<div class="w-3 h-3 rounded-full bg-red-500"></div>
+							<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+							<div class="w-3 h-3 rounded-full bg-green-500"></div>
+						</div>
+						<span class="text-gray-300 dark:text-gray-400 text-sm ml-2">achievements.txt</span>
+					</div>
+					
+					<div class="p-6">
+						<div class="text-yellow-400 dark:text-yellow-300 text-sm mb-4">## KEY_ACHIEVEMENTS</div>
+						<ul class="space-y-2 text-xs">
+							<li class="flex items-start gap-2 text-gray-300 dark:text-gray-400">
+								<span class="text-green-500 dark:text-green-400 flex-shrink-0">✓</span>
+								<span>Designed secure LAN/WAN topologies for academic projects</span>
+							</li>
+							<li class="flex items-start gap-2 text-gray-300 dark:text-gray-400">
+								<span class="text-green-500 dark:text-green-400 flex-shrink-0">✓</span>
+								<span>Configured routers, switches, and network devices</span>
+							</li>
+							<li class="flex items-start gap-2 text-gray-300 dark:text-gray-400">
+								<span class="text-green-500 dark:text-green-400 flex-shrink-0">✓</span>
+								<span>Implemented VLANs, network segmentation, and access controls</span>
+							</li>
+							<li class="flex items-start gap-2 text-gray-300 dark:text-gray-400">
+								<span class="text-green-500 dark:text-green-400 flex-shrink-0">✓</span>
+								<span>Experience with network simulation tools (Cisco Packet Tracer)</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Download Button -->
+				<a 
+					href="/FINAL_PBL_INFRASTRUCTURE.pkt" 
+					download
+					class="flex items-center justify-center gap-3 bg-gray-800 dark:bg-gray-900 hover:bg-gray-700 dark:hover:bg-gray-800 text-green-400 dark:text-green-300 border-2 border-green-500 dark:border-green-400 font-bold py-4 px-8 rounded-lg shadow-lg hover:shadow-xl transition group"
+				>
+					<svg class="w-5 h-5 group-hover:animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+					</svg>
+					<span class="text-sm">$ download network_file.pkt</span>
+				</a>
+			</div>
+		</div>
+	</div>
+</section>

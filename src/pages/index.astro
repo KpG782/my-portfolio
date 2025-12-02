@@ -1,11 +1,92 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Education from '../components/Education.astro';
+import Skills from '../components/Skills.astro';
+import Certifications from '../components/Certifications.astro';
+import Projects from '../components/Projects.astro';
+import Awards from '../components/Awards.astro';
+import NetworkInfrastructure from '../components/NetworkInfrastructure.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Contact from '../components/Contact.astro';
+import { ModeToggle } from '@/components/ModeToggle';
+import { InteractiveJourney } from '@/components/InteractiveJourney';
+import { GameNavigation } from '@/components/GameNavigation';
 ---
 
+<script is:inline>
+	const getThemePreference = () => {
+		if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
+			return localStorage.getItem('theme');
+		}
+		// Default to dark mode
+		return 'dark';
+	};
+	const isDark = getThemePreference() === 'dark';
+	document.documentElement.classList[isDark ? 'add' : 'remove']('dark');
+
+	if (typeof localStorage !== 'undefined') {
+		const observer = new MutationObserver(() => {
+			const isDark = document.documentElement.classList.contains('dark');
+			localStorage.setItem('theme', isDark ? 'dark' : 'light');
+		});
+		observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+	}
+</script>
+
 <Layout>
-	<Welcome />
+	<!-- Interactive Journey Intro -->
+	<InteractiveJourney client:load />
+	
+	<!-- Game Navigation -->
+	<GameNavigation client:load />
+	
+	<!-- Mode Toggle - Fixed Position -->
+	<div class="fixed top-16 right-4 z-50">
+		<ModeToggle client:load />
+	</div>
+	
+	<div class="pt-0">
+		<Hero />
+	
+	<!-- Combined Education & Skills Section -->
+	<section class="py-12 sm:py-16 bg-white dark:bg-gray-900">
+		<div class="container mx-auto px-4 sm:px-6 max-w-7xl">
+			<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-start">
+				<Education />
+				<div class="lg:sticky lg:top-24">
+					<Skills />
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<!-- Combined Certifications & Awards Section -->
+	<section class="py-12 sm:py-16 bg-gradient-to-br from-pink-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-950 dark:to-pink-950">
+		<div class="container mx-auto px-4 sm:px-6 max-w-7xl">
+			<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12">
+				<Certifications />
+				<Awards />
+			</div>
+		</div>
+	</section>
+	
+		<Projects />
+		<NetworkInfrastructure />
+		<Contact />
+	</div>
+	
+	<!-- Footer - Linux Terminal Style -->
+	<footer class="bg-gray-900 dark:bg-gray-950 border-t border-gray-700 dark:border-gray-600 text-gray-400 dark:text-gray-500 py-6 sm:py-8 font-mono">
+		<div class="container mx-auto px-4 sm:px-6 text-center">
+			<div class="text-xs sm:text-sm mb-3">
+				<span class="text-green-500 dark:text-green-400">jessan@portfolio</span>
+				<span class="text-gray-600 dark:text-gray-500">:</span>
+				<span class="text-blue-400 dark:text-blue-300">~</span>
+				<span class="text-gray-600 dark:text-gray-500">$</span>
+				<span class="ml-2">echo "Thanks for visiting!"</span>
+			</div>
+			<p class="text-xs sm:text-sm">&copy; 2025 Jessan Q. Mojica. All rights reserved.</p>
+		</div>
+	</footer>
 </Layout>

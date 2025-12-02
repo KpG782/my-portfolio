@@ -1,0 +1,48 @@
+---
+// Awards and Extra-Curricular Activities Section - Linux Terminal Style
+const awards = [
+	"Graduated with High Honors (SHS)",
+	"Top 29 under STEM Strand (SHS overall)",
+	"First Year Level Representative, College of Computing and Information Sciences – Student Council",
+	"Finance Committee Head and Executive Assistant Student, College of Computing and Information Sciences – Student Council",
+	"Leadership Award",
+	"2nd Runner Up in the Laro ng Lahi Herons Street Games 2023"
+];
+---
+
+<div id="awards" class="font-mono">
+	<!-- Terminal Header -->
+	<div class="mb-4">
+		<span class="text-green-500 dark:text-green-400">jessan@portfolio</span>
+		<span class="text-gray-500 dark:text-gray-400">:</span>
+		<span class="text-blue-400 dark:text-blue-300">~</span>
+		<span class="text-gray-500 dark:text-gray-400">$</span>
+		<span class="text-gray-300 dark:text-gray-400 ml-2">cat awards.log | grep 2022-2023</span>
+	</div>
+
+	<!-- Terminal Window -->
+	<div class="bg-gray-800 dark:bg-gray-900 rounded-lg border border-gray-700 dark:border-gray-600 overflow-hidden shadow-xl">
+		<!-- Terminal Title Bar -->
+		<div class="bg-gray-700 dark:bg-gray-800 px-4 py-2 flex items-center gap-2 border-b border-gray-600 dark:border-gray-700">
+			<div class="flex gap-1.5">
+				<div class="w-3 h-3 rounded-full bg-red-500"></div>
+				<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+				<div class="w-3 h-3 rounded-full bg-green-500"></div>
+			</div>
+			<span class="text-gray-300 dark:text-gray-400 text-sm ml-2">awards.log</span>
+		</div>
+
+		<!-- Terminal Content -->
+		<div class="p-6">
+			<div class="text-yellow-400 dark:text-yellow-300 text-sm mb-4">## AWARDS_AND_ACTIVITIES [2022-2023]</div>
+			<div class="space-y-2 text-xs">
+				{awards.map((award, index) => (
+					<div class="flex items-start gap-2 text-gray-300 dark:text-gray-400 hover:text-green-400 dark:hover:text-green-300 transition">
+						<span class="text-yellow-500 dark:text-yellow-400 flex-shrink-0">★</span>
+						<span class="leading-relaxed">{award}</span>
+					</div>
+				))}
+			</div>
+		</div>
+	</div>
+</div>

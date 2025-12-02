@@ -1,0 +1,51 @@
+---
+import { AnimatedTestimonials } from '@/components/ui/animated-testimonials';
+
+const testimonials = [
+  {
+    quote: "Jessan's dedication to learning and problem-solving is exceptional. Their ability to quickly grasp complex IT concepts and apply them practically is impressive. A true asset to any team.",
+    name: "Dr. Maria Santos",
+    designation: "Professor of Computer Science",
+    src: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3",
+  },
+  {
+    quote: "Working with Jessan on our capstone project was a great experience. Their technical skills in network configuration and collaborative approach made a significant impact on our success.",
+    name: "Alex Rivera",
+    designation: "Fellow IT Student & Team Lead",
+    src: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3",
+  },
+  {
+    quote: "Jessan demonstrates remarkable initiative and creativity in solving technical challenges. Their passion for cybersecurity and network administration is evident in every project they undertake.",
+    name: "Prof. John Martinez",
+    designation: "IT Department Head",
+    src: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3",
+  },
+  {
+    quote: "An outstanding student with a strong work ethic. Jessan's ability to balance academic excellence with practical application in server administration and network security sets them apart.",
+    name: "Sarah Chen",
+    designation: "Academic Advisor",
+    src: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3",
+  },
+  {
+    quote: "Jessan's contributions to our study group were invaluable. Their clear explanations of complex networking concepts and willingness to help others learn made a real difference in our understanding.",
+    name: "Michael Torres",
+    designation: "Peer & Study Group Member",
+    src: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3",
+  },
+];
+---
+
+<section id="testimonials" class="py-16 bg-gradient-to-br from-white via-pink-50 to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+  <div class="container mx-auto px-6 max-w-6xl">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold mb-3 bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+        Testimonials
+      </h2>
+      <p class="text-gray-600 dark:text-gray-300 text-base max-w-2xl mx-auto">
+        What people say about working and learning with me
+      </p>
+    </div>
+    
+    <AnimatedTestimonials testimonials={testimonials} autoplay={true} client:load />
+  </div>
+</section>

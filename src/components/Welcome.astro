@@ -1,210 +1,261 @@
 ---
-import astroLogo from '../assets/astro.svg';
-import background from '../assets/background.svg';
+// Jessan Mojica Portfolio Resume
 ---
 
-<div id="container">
-	<img id="background" src={background.src} alt="" fetchpriority="high" />
-	<main>
-		<section id="hero">
-			<a href="https://astro.build"
-				><img src={astroLogo.src} width="115" height="48" alt="Astro Homepage" /></a
-			>
-			<h1>
-				To get started, open the <code><pre>src/pages</pre></code> directory in your project.
-			</h1>
-			<section id="links">
-				<a class="button" href="https://docs.astro.build">Read our docs</a>
-				<a href="https://astro.build/chat"
-					>Join our Discord <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.14 96.36"
-						><path
-							fill="currentColor"
-							d="M107.7 8.07A105.15 105.15 0 0 0 81.47 0a72.06 72.06 0 0 0-3.36 6.83 97.68 97.68 0 0 0-29.11 0A72.37 72.37 0 0 0 45.64 0a105.89 105.89 0 0 0-26.25 8.09C2.79 32.65-1.71 56.6.54 80.21a105.73 105.73 0 0 0 32.17 16.15 77.7 77.7 0 0 0 6.89-11.11 68.42 68.42 0 0 1-10.85-5.18c.91-.66 1.8-1.34 2.66-2a75.57 75.57 0 0 0 64.32 0c.87.71 1.76 1.39 2.66 2a68.68 68.68 0 0 1-10.87 5.19 77 77 0 0 0 6.89 11.1 105.25 105.25 0 0 0 32.19-16.14c2.64-27.38-4.51-51.11-18.9-72.15ZM42.45 65.69C36.18 65.69 31 60 31 53s5-12.74 11.43-12.74S54 46 53.89 53s-5.05 12.69-11.44 12.69Zm42.24 0C78.41 65.69 73.25 60 73.25 53s5-12.74 11.44-12.74S96.23 46 96.12 53s-5.04 12.69-11.43 12.69Z"
-						></path></svg
-					>
+<div class="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
+	<!-- Header/Hero Section -->
+	<header class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-20">
+		<div class="container mx-auto px-6 max-w-4xl">
+			<div class="flex flex-col md:flex-row items-center gap-8">
+				<div class="w-32 h-32 bg-white rounded-full flex items-center justify-center text-blue-600 text-5xl font-bold shadow-xl">
+					JM
+				</div>
+				<div class="flex-1 text-center md:text-left">
+					<h1 class="text-4xl md:text-5xl font-bold mb-2">Jessan Mojica</h1>
+					<p class="text-xl md:text-2xl text-blue-100 mb-4">Full Stack Developer & Designer</p>
+					<div class="flex flex-wrap gap-4 justify-center md:justify-start text-sm">
+						<a href="mailto:jessan@example.com" class="flex items-center gap-2 hover:text-blue-200 transition">
+							<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+								<path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+								<path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+							</svg>
+							jessan@example.com
+						</a>
+						<a href="https://github.com/jessanmojica" class="flex items-center gap-2 hover:text-blue-200 transition">
+							<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+								<path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+							</svg>
+							GitHub
+						</a>
+						<a href="https://www.linkedin.com/in/jessan-mojica/" class="flex items-center gap-2 hover:text-blue-200 transition">
+							<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+								<path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+							</svg>
+							LinkedIn
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- Main Content -->
+	<main class="container mx-auto px-6 py-12 max-w-4xl">
+		
+		<!-- About Section -->
+		<section class="mb-12">
+			<h2 class="text-3xl font-bold text-gray-800 mb-4 border-b-4 border-blue-600 pb-2 inline-block">About Me</h2>
+			<p class="text-gray-700 leading-relaxed text-lg">
+				Passionate full-stack developer with expertise in modern web technologies and a keen eye for design. 
+				I specialize in creating elegant, user-friendly applications that solve real-world problems. 
+				With a strong foundation in both frontend and backend development, I bring ideas to life with clean, 
+				maintainable code and exceptional attention to detail.
+			</p>
+		</section>
+
+		<!-- Skills Section -->
+		<section class="mb-12">
+			<h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-4 border-blue-600 pb-2 inline-block">Technical Skills</h2>
+			<div class="grid md:grid-cols-2 gap-6">
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-semibold text-blue-600 mb-4">Frontend Development</h3>
+					<div class="flex flex-wrap gap-2">
+						<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">React</span>
+						<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Vue.js</span>
+						<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Astro</span>
+						<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">TypeScript</span>
+						<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Tailwind CSS</span>
+						<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+					</div>
+				</div>
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-semibold text-purple-600 mb-4">Backend Development</h3>
+					<div class="flex flex-wrap gap-2">
+						<span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Node.js</span>
+						<span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Express</span>
+						<span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">PostgreSQL</span>
+						<span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">MongoDB</span>
+						<span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">REST APIs</span>
+						<span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">GraphQL</span>
+					</div>
+				</div>
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-semibold text-green-600 mb-4">Tools & Platforms</h3>
+					<div class="flex flex-wrap gap-2">
+						<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Git</span>
+						<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Docker</span>
+						<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">AWS</span>
+						<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Vercel</span>
+						<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">CI/CD</span>
+						<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Figma</span>
+					</div>
+				</div>
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-semibold text-orange-600 mb-4">Other Skills</h3>
+					<div class="flex flex-wrap gap-2">
+						<span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">UI/UX Design</span>
+						<span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Responsive Design</span>
+						<span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Agile</span>
+						<span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Testing</span>
+						<span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Accessibility</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Experience Section -->
+		<section class="mb-12">
+			<h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-4 border-blue-600 pb-2 inline-block">Professional Experience</h2>
+			<div class="space-y-6">
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition border-l-4 border-blue-600">
+					<div class="flex flex-col md:flex-row md:justify-between md:items-start mb-3">
+						<div>
+							<h3 class="text-xl font-bold text-gray-800">Senior Full Stack Developer</h3>
+							<p class="text-blue-600 font-medium">Tech Innovations Inc.</p>
+						</div>
+						<span class="text-gray-500 text-sm mt-2 md:mt-0">2022 - Present</span>
+					</div>
+					<ul class="list-disc list-inside text-gray-700 space-y-2">
+						<li>Led development of enterprise web applications serving 100K+ users</li>
+						<li>Architected scalable microservices using Node.js and Docker</li>
+						<li>Improved application performance by 40% through optimization techniques</li>
+						<li>Mentored junior developers and conducted code reviews</li>
+					</ul>
+				</div>
+
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition border-l-4 border-purple-600">
+					<div class="flex flex-col md:flex-row md:justify-between md:items-start mb-3">
+						<div>
+							<h3 class="text-xl font-bold text-gray-800">Full Stack Developer</h3>
+							<p class="text-purple-600 font-medium">Digital Solutions Agency</p>
+						</div>
+						<span class="text-gray-500 text-sm mt-2 md:mt-0">2020 - 2022</span>
+					</div>
+					<ul class="list-disc list-inside text-gray-700 space-y-2">
+						<li>Built responsive web applications using React, Vue.js, and modern CSS frameworks</li>
+						<li>Developed RESTful APIs and integrated third-party services</li>
+						<li>Collaborated with designers to implement pixel-perfect UI designs</li>
+						<li>Reduced page load times by 50% through performance optimization</li>
+					</ul>
+				</div>
+
+				<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition border-l-4 border-green-600">
+					<div class="flex flex-col md:flex-row md:justify-between md:items-start mb-3">
+						<div>
+							<h3 class="text-xl font-bold text-gray-800">Frontend Developer</h3>
+							<p class="text-green-600 font-medium">Creative Web Studio</p>
+						</div>
+						<span class="text-gray-500 text-sm mt-2 md:mt-0">2018 - 2020</span>
+					</div>
+					<ul class="list-disc list-inside text-gray-700 space-y-2">
+						<li>Developed interactive user interfaces for client websites and applications</li>
+						<li>Ensured cross-browser compatibility and responsive design principles</li>
+						<li>Collaborated with cross-functional teams in agile environment</li>
+						<li>Implemented accessibility standards (WCAG 2.1) across all projects</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<!-- Projects Section -->
+		<section class="mb-12">
+			<h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-4 border-blue-600 pb-2 inline-block">Featured Projects</h2>
+			<div class="grid md:grid-cols-2 gap-6">
+				<div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-bold text-gray-800 mb-2">E-Commerce Platform</h3>
+					<p class="text-gray-700 mb-4">Full-stack online shopping platform with real-time inventory management and secure payment processing.</p>
+					<div class="flex flex-wrap gap-2 mb-4">
+						<span class="bg-blue-600 text-white px-2 py-1 rounded text-xs">React</span>
+						<span class="bg-blue-600 text-white px-2 py-1 rounded text-xs">Node.js</span>
+						<span class="bg-blue-600 text-white px-2 py-1 rounded text-xs">PostgreSQL</span>
+						<span class="bg-blue-600 text-white px-2 py-1 rounded text-xs">Stripe</span>
+					</div>
+					<a href="#" class="text-blue-600 hover:text-blue-800 font-medium flex items-center gap-2">
+						View Project →
+					</a>
+				</div>
+
+				<div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-bold text-gray-800 mb-2">Task Management App</h3>
+					<p class="text-gray-700 mb-4">Collaborative project management tool with real-time updates, kanban boards, and team chat functionality.</p>
+					<div class="flex flex-wrap gap-2 mb-4">
+						<span class="bg-purple-600 text-white px-2 py-1 rounded text-xs">Vue.js</span>
+						<span class="bg-purple-600 text-white px-2 py-1 rounded text-xs">Express</span>
+						<span class="bg-purple-600 text-white px-2 py-1 rounded text-xs">MongoDB</span>
+						<span class="bg-purple-600 text-white px-2 py-1 rounded text-xs">Socket.io</span>
+					</div>
+					<a href="#" class="text-purple-600 hover:text-purple-800 font-medium flex items-center gap-2">
+						View Project →
+					</a>
+				</div>
+
+				<div class="bg-gradient-to-br from-green-50 to-green-100 rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-bold text-gray-800 mb-2">Weather Dashboard</h3>
+					<p class="text-gray-700 mb-4">Interactive weather application with location-based forecasts, historical data, and beautiful visualizations.</p>
+					<div class="flex flex-wrap gap-2 mb-4">
+						<span class="bg-green-600 text-white px-2 py-1 rounded text-xs">Astro</span>
+						<span class="bg-green-600 text-white px-2 py-1 rounded text-xs">TypeScript</span>
+						<span class="bg-green-600 text-white px-2 py-1 rounded text-xs">Tailwind</span>
+						<span class="bg-green-600 text-white px-2 py-1 rounded text-xs">Chart.js</span>
+					</div>
+					<a href="#" class="text-green-600 hover:text-green-800 font-medium flex items-center gap-2">
+						View Project →
+					</a>
+				</div>
+
+				<div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-lg shadow-md p-6 hover:shadow-xl transition">
+					<h3 class="text-xl font-bold text-gray-800 mb-2">Portfolio Generator</h3>
+					<p class="text-gray-700 mb-4">Open-source tool for developers to create beautiful portfolio websites with customizable themes and templates.</p>
+					<div class="flex flex-wrap gap-2 mb-4">
+						<span class="bg-orange-600 text-white px-2 py-1 rounded text-xs">React</span>
+						<span class="bg-orange-600 text-white px-2 py-1 rounded text-xs">Next.js</span>
+						<span class="bg-orange-600 text-white px-2 py-1 rounded text-xs">Tailwind</span>
+						<span class="bg-orange-600 text-white px-2 py-1 rounded text-xs">MDX</span>
+					</div>
+					<a href="#" class="text-orange-600 hover:text-orange-800 font-medium flex items-center gap-2">
+						View Project →
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Education Section -->
+		<section class="mb-12">
+			<h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-4 border-blue-600 pb-2 inline-block">Education</h2>
+			<div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition">
+				<div class="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+					<div>
+						<h3 class="text-xl font-bold text-gray-800">Bachelor of Science in Computer Science</h3>
+						<p class="text-blue-600 font-medium">University of Technology</p>
+					</div>
+					<span class="text-gray-500 text-sm mt-2 md:mt-0">2014 - 2018</span>
+				</div>
+				<p class="text-gray-700">Graduated with honors • GPA: 3.8/4.0</p>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section class="bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl shadow-xl p-8 text-center text-white">
+			<h2 class="text-3xl font-bold mb-4">Let's Work Together</h2>
+			<p class="text-lg text-blue-100 mb-6">
+				I'm always interested in hearing about new projects and opportunities.
+			</p>
+			<div class="flex flex-wrap gap-4 justify-center">
+				<a href="mailto:jessan@example.com" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition shadow-md">
+					Get In Touch
 				</a>
-			</section>
+				<a href="#" class="bg-transparent border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition">
+					Download Resume
+				</a>
+			</div>
 		</section>
 	</main>
 
-	<a href="https://astro.build/blog/astro-5/" id="news" class="box">
-		<svg width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg"
-			><path
-				d="M24.667 12c1.333 1.414 2 3.192 2 5.334 0 4.62-4.934 5.7-7.334 12C18.444 28.567 18 27.456 18 26c0-4.642 6.667-7.053 6.667-14Zm-5.334-5.333c1.6 1.65 2.4 3.43 2.4 5.333 0 6.602-8.06 7.59-6.4 17.334C13.111 27.787 12 25.564 12 22.666c0-4.434 7.333-8 7.333-16Zm-6-5.333C15.111 3.555 16 5.556 16 7.333c0 8.333-11.333 10.962-5.333 22-3.488-.774-6-4-6-8 0-8.667 8.666-10 8.666-20Z"
-				fill="#111827"></path></svg
-		>
-		<h2>What's New in Astro 5.0?</h2>
-		<p>
-			From content layers to server islands, click to learn more about the new features and
-			improvements in Astro 5.0
-		</p>
-	</a>
+	<!-- Footer -->
+	<footer class="bg-gray-800 text-gray-300 py-8 mt-12">
+		<div class="container mx-auto px-6 text-center">
+			<p>&copy; 2024 Jessan Mojica. All rights reserved.</p>
+			<p class="text-sm mt-2">Built with Astro & Tailwind CSS</p>
+		</div>
+	</footer>
 </div>
-
-<style>
-	#background {
-		position: fixed;
-		top: 0;
-		left: 0;
-		width: 100%;
-		height: 100%;
-		z-index: -1;
-		filter: blur(100px);
-	}
-
-	#container {
-		font-family: Inter, Roboto, 'Helvetica Neue', 'Arial Nova', 'Nimbus Sans', Arial, sans-serif;
-		height: 100%;
-	}
-
-	main {
-		height: 100%;
-		display: flex;
-		justify-content: center;
-	}
-
-	#hero {
-		display: flex;
-		align-items: start;
-		flex-direction: column;
-		justify-content: center;
-		padding: 16px;
-	}
-
-	h1 {
-		font-size: 22px;
-		margin-top: 0.25em;
-	}
-
-	#links {
-		display: flex;
-		gap: 16px;
-	}
-
-	#links a {
-		display: flex;
-		align-items: center;
-		padding: 10px 12px;
-		color: #111827;
-		text-decoration: none;
-		transition: color 0.2s;
-	}
-
-	#links a:hover {
-		color: rgb(78, 80, 86);
-	}
-
-	#links a svg {
-		height: 1em;
-		margin-left: 8px;
-	}
-
-	#links a.button {
-		color: white;
-		background: linear-gradient(83.21deg, #3245ff 0%, #bc52ee 100%);
-		box-shadow:
-			inset 0 0 0 1px rgba(255, 255, 255, 0.12),
-			inset 0 -2px 0 rgba(0, 0, 0, 0.24);
-		border-radius: 10px;
-	}
-
-	#links a.button:hover {
-		color: rgb(230, 230, 230);
-		box-shadow: none;
-	}
-
-	pre {
-		font-family:
-			ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono',
-			monospace;
-		font-weight: normal;
-		background: linear-gradient(14deg, #d83333 0%, #f041ff 100%);
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-clip: text;
-		margin: 0;
-	}
-
-	h2 {
-		margin: 0 0 1em;
-		font-weight: normal;
-		color: #111827;
-		font-size: 20px;
-	}
-
-	p {
-		color: #4b5563;
-		font-size: 16px;
-		line-height: 24px;
-		letter-spacing: -0.006em;
-		margin: 0;
-	}
-
-	code {
-		display: inline-block;
-		background:
-			linear-gradient(66.77deg, #f3cddd 0%, #f5cee7 100%) padding-box,
-			linear-gradient(155deg, #d83333 0%, #f041ff 18%, #f5cee7 45%) border-box;
-		border-radius: 8px;
-		border: 1px solid transparent;
-		padding: 6px 8px;
-	}
-
-	.box {
-		padding: 16px;
-		background: rgba(255, 255, 255, 1);
-		border-radius: 16px;
-		border: 1px solid white;
-	}
-
-	#news {
-		position: absolute;
-		bottom: 16px;
-		right: 16px;
-		max-width: 300px;
-		text-decoration: none;
-		transition: background 0.2s;
-		backdrop-filter: blur(50px);
-	}
-
-	#news:hover {
-		background: rgba(255, 255, 255, 0.55);
-	}
-
-	@media screen and (max-height: 368px) {
-		#news {
-			display: none;
-		}
-	}
-
-	@media screen and (max-width: 768px) {
-		#container {
-			display: flex;
-			flex-direction: column;
-		}
-
-		#hero {
-			display: block;
-			padding-top: 10%;
-		}
-
-		#links {
-			flex-wrap: wrap;
-		}
-
-		#links a.button {
-			padding: 14px 18px;
-		}
-
-		#news {
-			right: 16px;
-			left: 16px;
-			bottom: 2.5rem;
-			max-width: 100%;
-		}
-
-		h1 {
-			line-height: 1.5;
-		}
-	}
-</style>

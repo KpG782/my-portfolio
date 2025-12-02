@@ -1,0 +1,93 @@
+---
+import { ProjectCard3D } from './ProjectCard3D';
+
+// Projects Completed Section - Linux Terminal Style
+const projects = [
+	{
+		title: "BIZCON",
+		description: "Business management platform for streamlining operations and team collaboration.",
+		tech: ["HTML", "CSS", "JavaScript"],
+		features: ["User authentication", "Business analytics", "Task tracking", "Document management"],
+		image: "/bizcon-interface.jpg",
+		color: "from-purple-600 to-pink-500"
+	},
+	{
+		title: "ROBOLUTION",
+		description: "Collaborative robotics platform for educational and industrial automation.",
+		tech: ["Web Development", "Python"],
+		features: ["Modular robot design", "Programming interface", "Real-time control", "Educational resources"],
+		image: "/robolution-interface.jpg",
+		color: "from-pink-500 to-purple-600"
+	},
+	{
+		title: "Enrollment System",
+		description: "Database-driven system for managing student registrations and records.",
+		tech: ["Java", "MySQL"],
+		features: ["Student registration", "Database integration", "Academic records", "User-friendly GUI"],
+		image: "/enrollment-interface.jpg",
+		color: "from-purple-500 to-purple-600"
+	},
+	{
+		title: "NutriWeb",
+		description: "Interactive health and fitness website with exercise programs and nutrition tools.",
+		tech: ["JavaScript", "CSS", "HTML"],
+		features: ["Exercise programs", "Nutrition facts", "BMI calculator", "Health tracking"],
+		image: "/nutriweb-interface.jpg",
+		color: "from-pink-500 to-pink-600"
+	},
+	{
+		title: "GWAPO Airlines",
+		description: "Web-based flight reservation system for seamless booking and management.",
+		tech: ["PHP", "MySQL"],
+		features: ["Flight booking", "Payment system", "Real-time availability", "Ticket management"],
+		image: "/gwapoairlines.jpg",
+		color: "from-pink-600 to-purple-500"
+	},
+	{
+		title: "Smart Dustbin",
+		description: "Arduino-powered contactless waste disposal system promoting hygiene.",
+		tech: ["Arduino", "C++", "IoT"],
+		features: ["Contactless disposal", "Automated operation", "Sensor integration", "Eco-friendly design"],
+		image: "/arduino-project.jpg",
+		color: "from-purple-500 to-pink-600"
+	},
+	{
+		title: "Dining Reservation",
+		description: "Online table booking system with real-time availability and menu viewing.",
+		tech: ["PHP", "SQL", "JavaScript"],
+		features: ["Real-time booking", "Menu viewing", "Instant updates", "Easy reservation"],
+		image: "/bookingwebsite.jpg",
+		color: "from-pink-600 to-purple-600"
+	}
+];
+---
+
+<section id="projects" class="py-12 sm:py-16 bg-white dark:bg-gray-900 font-mono">
+	<div class="container mx-auto px-4 sm:px-6 max-w-6xl">
+		<!-- Terminal Header -->
+		<div class="mb-6 sm:mb-8 text-center text-xs sm:text-sm">
+			<span class="text-green-500 dark:text-green-400">jessan@portfolio</span>
+			<span class="text-gray-500 dark:text-gray-400">:</span>
+			<span class="text-blue-400 dark:text-blue-300">~</span>
+			<span class="text-gray-500 dark:text-gray-400">$</span>
+			<span class="text-gray-300 dark:text-gray-400 ml-2">ls -la ~/projects/</span>
+		</div>
+
+		<div class="text-yellow-400 dark:text-yellow-300 text-xs sm:text-sm mb-6 sm:mb-8 text-center">## COMPLETED_PROJECTS</div>
+
+		<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+			{projects.map((project) => (
+				<ProjectCard3D
+					client:load
+					title={project.title}
+					description={project.description}
+					objective={project.objective}
+					tech={project.tech}
+					features={project.features}
+					image={project.image}
+					color={project.color}
+				/>
+			))}
+		</div>
+	</div>
+</section>

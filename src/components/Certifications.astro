@@ -1,0 +1,172 @@
+---
+// Certifications & Trainings Section - Linux Terminal Style
+const certifications = [
+	"Ethical Hacker",
+	"HTML Essentials",
+	"Introduction to Cybersecurity",
+	"Introduction to Modern AI",
+	"AWS Cloud Practitioner Essentials",
+	"Borcelle Studio",
+	"Grandstream Certified Specialist Networking Solution",
+	"Cybersecurity Fundamentals",
+	"Internet Resource Management",
+	"Cybersecurity Seminar of Infotech Olympics 2024: Tech Trailblazers",
+	"Introduction to Network and System Administration",
+	"ISC2 Certified in Cybersecurity",
+	"Kwentuhang Cybersecurity: The Human Firewall for 2025",
+	"Capstone Orientation for 4th Year IT Students",
+	"Microsoft Student SOC Program Foundations Training"
+];
+---
+
+<div id="certifications" class="font-mono">
+	<!-- Terminal Header -->
+	<div class="mb-4">
+		<span class="text-green-500 dark:text-green-400">jessan@portfolio</span>
+		<span class="text-gray-500 dark:text-gray-400">:</span>
+		<span class="text-blue-400 dark:text-blue-300">~</span>
+		<span class="text-gray-500 dark:text-gray-400">$</span>
+		<span class="text-gray-300 dark:text-gray-400 ml-2">cat certifications.log</span>
+	</div>
+
+	<div class="relative">
+		<!-- Carousel Container -->
+		<div class="overflow-hidden rounded-lg shadow-xl bg-gray-800 dark:bg-gray-900 border border-gray-700 dark:border-gray-600">
+			<div class="carousel-wrapper" id="certCarousel">
+				{certifications.map((cert, index) => (
+					<div 
+						class={`carousel-item ${index === 0 ? 'active' : ''}`}
+						data-index={index}
+					>
+						<div class="bg-gray-900 dark:bg-gray-950 text-green-400 dark:text-green-300 p-8 min-h-[220px] flex items-center justify-center border-l-4 border-green-500 dark:border-green-400">
+							<div class="text-center">
+								<div class="mb-4 text-yellow-400 dark:text-yellow-300 text-sm">
+									[CERT_{String(index + 1).padStart(2, '0')}]
+								</div>
+								<h3 class="text-lg md:text-xl font-bold leading-tight px-4 text-gray-300 dark:text-gray-400">
+									{cert}
+								</h3>
+								<div class="mt-4 text-gray-500 dark:text-gray-600 text-xs font-medium">
+									Certificate {index + 1} of {certifications.length}
+								</div>
+								<div class="mt-2">
+									<span class="text-green-500 dark:text-green-400 text-xs">✓ Verified</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+
+		<!-- Navigation Buttons -->
+		<button 
+			id="prevBtn" 
+			class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-3 bg-gray-700 dark:bg-gray-800 hover:bg-gray-600 dark:hover:bg-gray-700 text-green-400 dark:text-green-300 p-3 border border-gray-600 dark:border-gray-700 shadow-lg hover:shadow-xl transition z-10 focus:outline-none focus:ring-2 focus:ring-green-500"
+			aria-label="Previous certification"
+		>
+			<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+				<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M15 19l-7-7 7-7"/>
+			</svg>
+		</button>
+		
+		<button 
+			id="nextBtn"
+			class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-3 bg-gray-700 dark:bg-gray-800 hover:bg-gray-600 dark:hover:bg-gray-700 text-green-400 dark:text-green-300 p-3 border border-gray-600 dark:border-gray-700 shadow-lg hover:shadow-xl transition z-10 focus:outline-none focus:ring-2 focus:ring-green-500"
+			aria-label="Next certification"
+		>
+			<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+				<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"/>
+			</svg>
+		</button>
+
+		<!-- Indicators -->
+		<div class="flex justify-center gap-1.5 mt-6" id="indicators">
+			{certifications.map((_, index) => (
+				<button
+					class={`indicator w-2 h-2 rounded-full transition ${index === 0 ? 'bg-green-500 dark:bg-green-400 w-6' : 'bg-gray-600 dark:bg-gray-700 hover:bg-green-500 dark:hover:bg-green-400'}`}
+					data-index={index}
+					aria-label={`Go to certification ${index + 1}`}
+				/>
+			))}
+		</div>
+	</div>
+</div>
+
+<style>
+	.carousel-wrapper {
+		position: relative;
+		width: 100%;
+	}
+
+	.carousel-item {
+		display: none;
+		animation: fadeIn 0.5s ease-in-out;
+	}
+
+	.carousel-item.active {
+		display: block;
+	}
+
+	@keyframes fadeIn {
+		from {
+			opacity: 0;
+			transform: translateX(20px);
+		}
+		to {
+			opacity: 1;
+			transform: translateX(0);
+		}
+	}
+</style>
+
+<script>
+	let currentIndex = 0;
+	const items = document.querySelectorAll('.carousel-item');
+	const indicators = document.querySelectorAll('.indicator');
+	const totalItems = items.length;
+
+	function showSlide(index: number) {
+		// Remove active class from all items and indicators
+		items.forEach(item => item.classList.remove('active'));
+		indicators.forEach(indicator => {
+			indicator.classList.remove('bg-green-500', 'dark:bg-green-400', 'w-8');
+			indicator.classList.add('bg-gray-600', 'dark:bg-gray-700');
+		});
+
+		// Add active class to current item and indicator
+		items[index].classList.add('active');
+		indicators[index].classList.add('bg-green-500', 'dark:bg-green-400', 'w-8');
+		indicators[index].classList.remove('bg-gray-600', 'dark:bg-gray-700');
+		
+		currentIndex = index;
+	}
+
+	function nextSlide() {
+		const next = (currentIndex + 1) % totalItems;
+		showSlide(next);
+	}
+
+	function prevSlide() {
+		const prev = (currentIndex - 1 + totalItems) % totalItems;
+		showSlide(prev);
+	}
+
+	// Event listeners
+	document.getElementById('nextBtn')?.addEventListener('click', nextSlide);
+	document.getElementById('prevBtn')?.addEventListener('click', prevSlide);
+
+	// Indicator clicks
+	indicators.forEach((indicator, index) => {
+		indicator.addEventListener('click', () => showSlide(index));
+	});
+
+	// Keyboard navigation
+	document.addEventListener('keydown', (e) => {
+		if (e.key === 'ArrowLeft') prevSlide();
+		if (e.key === 'ArrowRight') nextSlide();
+	});
+
+	// Auto-play (optional, every 5 seconds)
+	setInterval(nextSlide, 5000);
+</script>
